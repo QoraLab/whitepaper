@@ -473,7 +473,7 @@ Failure cases were simulated and reverted as expected:
 ### UI end-to-end
 
 - Web app: wallet-only build with an injected signer, create, deposit, withdraw, send, fund, sign, copy and claim a ColdNote, then clean up.
-- Desktop: installed Windows build, onboarding, keychain, deploy, deposit, withdraw, send, re-key.
+- Desktop: installed Windows build, onboarding, keychain, deploy, deposit, withdraw and send.
 
 The full record and transaction links are in the repository's `docs/qa` notes and in the profile README.
 
